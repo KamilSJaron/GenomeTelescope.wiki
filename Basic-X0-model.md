@@ -1,4 +1,4 @@
-It's NOT WORKING ATM. I messed up something, let me fix it (hopefully some itme soon)
+documentaiton of this will be added soon
 
 ```R
 library(GenomeTelescope)
@@ -25,7 +25,7 @@ plot_two_tissue_model(two_tissue_model)
 two_tissue_est <- coef(two_tissue_model)
 
 sperm_coverage <- coef(two_tissue_model)['kmercov'] - (coef(two_tissue_model)['kmercov2'] - coef(two_tissue_model)['kmercov'])
-x <- x - sperm_coverage
+x <- round(x - sperm_coverage)
 
 estKmercov <- coef(two_tissue_model)['kmercov2'] - coef(two_tissue_model)['kmercov']
 estR <- female_coefficients_est['r']
